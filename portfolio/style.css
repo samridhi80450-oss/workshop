@@ -1,0 +1,32 @@
+ :root {
+    --text-color:black;
+    --link-color:blue;
+    --background-color:white;
+ }
+* {
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+}
+html{
+    scroll-behaviour: smooth;
+}
+body{
+    background-color: rgb(250, 245, 215);
+    font-family:Roboto Condensed;
+}
+a {
+    color:blue;
+}
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;  
+    padding: 0 50px;
+    height: 80px;
+}
+nav .right a{
+    margin:0 10px;}
+nav.right a span{ margin-left:5px;}
+
+
